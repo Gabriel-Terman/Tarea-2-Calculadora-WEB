@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 500;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #000000;
+    display: grid;
+    place-items: center;
+}
+
+.calculadora {
+    background-color: #000000;
+    color: white;
+    width: 350px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: .5rem;
+}
+
+.pantalla {
+    grid-column: 1 / -1;
+    padding: .5rem;
+    font-size: 3rem;
+    text-align: right;
+    font-family: monospace;
+    font-weight: 600;
+}
+
+.btn {
+    background-color: #272727;;
+    color: white;
+    border: none;
+    padding: 1.2rem .5rem;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5rem;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: #090c31;
+}
+
+#borrar {
+    background-color: #5a5a5a;
+}
+#borrar:hover {
+    background-color: #7a7a7a;
+}
+
+#clear {
+    background-color: #5a5a5a;
+}
+#clear:hover {
+    background-color: #7a7a7a;
+}
+
+#porcentaje {
+    background-color: #5a5a5a;
+}
+#porcentaje:hover {
+    background-color: #7a7a7a;
+}
+
+#division {
+    background-color: #ff7b00;
+}
+#division:hover {
+    background-color: #ff8800;
+}
+
+#multiplicacion {
+    background-color: #ff7b00;
+}
+#multiplicacion:hover {
+    background-color: #ff8800;
+}
+
+#resta {
+    background-color: #ff7b00;
+}
+#resta:hover {
+    background-color: #ff8800;
+}
+
+#suma {
+    background-color: #ff7b00;
+}
+#suma:hover {
+    background-color: #ff8800;
+}
+
+#igual {
+    background-color: #ff7b00;
+}
+#igual:hover {
+    background-color: #ff8800;
+}
